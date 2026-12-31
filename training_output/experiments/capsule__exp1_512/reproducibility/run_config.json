@@ -1,0 +1,50 @@
+{
+  "category": "capsule",
+  "experiment": "exp1_512",
+  "seed": 42,
+  "hyperparameters": {
+    "backbone": "wide_resnet50_2",
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "pre_trained": true,
+    "coreset_sampling_ratio": 0.1,
+    "num_neighbors": 9,
+    "max_epochs": 1,
+    "batch_size": 16,
+    "image_size": 512
+  },
+  "split": {
+    "trainRatio": 0.8,
+    "trainCount": 175,
+    "calibrationCount": 44,
+    "total": 219
+  },
+  "percentiles": [
+    95,
+    97,
+    98,
+    99
+  ],
+  "selectedRule": "P99",
+  "datasetCounts": {
+    "train_good": 219,
+    "test_good": 23,
+    "test_defects": 109,
+    "ground_truth": 109
+  },
+  "environment": {
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "anomalib": "2.9.1",
+    "torch": "2.16.0+cpu",
+    "threadLimits": {
+      "OPENBLAS_NUM_THREADS": 1,
+      "MKL_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "NUMEXPR_NUM_THREADS": 1
+    }
+  },
+  "createdAt": "2026-12-30T12:34:32"
+}

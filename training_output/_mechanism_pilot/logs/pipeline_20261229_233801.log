@@ -1,0 +1,7 @@
+2026-12-29 23:38:01,912 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\_mechanism_pilot\logs\pipeline_20261229_233801.log
+2026-12-29 23:38:01,917 | INFO | 【阶段开始】split
+2026-12-29 23:38:19,794 | INFO | 划分完成：训练 6 张 / 校准 2 张（共 8 张）
+2026-12-29 23:38:19,799 | INFO | 【阶段成功】split，耗时 17.9 秒
+2026-12-29 23:38:19,803 | INFO | 【阶段开始】train
+2026-12-29 23:38:26,765 | INFO | checkpoint：D:\Industrial-Defect-Detection\training_output\_mechanism_pilot\checkpoints\Patchcore\MVTecAD\capsule\v0\weights\lightning\model.ckpt
+2026-12-29 23:38:26,770 | INFO | 【阶段成功】train，耗时 7.0 秒

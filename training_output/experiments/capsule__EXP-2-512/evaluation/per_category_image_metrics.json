@@ -1,0 +1,56 @@
+{
+  "threshold": 0.8774900078773499,
+  "categories": {
+    "good": {
+      "image_count": 23,
+      "false_positives": 0,
+      "false_positive_rate": 0.0,
+      "score_max": 0.5208550095558167
+    },
+    "crack": {
+      "image_count": 23,
+      "detected": 11,
+      "missed": 12,
+      "miss_rate": 0.5217391304347826,
+      "score_min": 0.5327962040901184,
+      "score_mean": 0.8165244071379952,
+      "score_max": 1.0
+    },
+    "faulty_imprint": {
+      "image_count": 22,
+      "detected": 2,
+      "missed": 20,
+      "miss_rate": 0.9090909090909091,
+      "score_min": 0.5256237983703613,
+      "score_mean": 0.7153948599641974,
+      "score_max": 0.9071179628372192
+    },
+    "poke": {
+      "image_count": 21,
+      "detected": 4,
+      "missed": 17,
+      "miss_rate": 0.8095238095238095,
+      "score_min": 0.5898269414901733,
+      "score_mean": 0.7791846082324073,
+      "score_max": 1.0
+    },
+    "scratch": {
+      "image_count": 23,
+      "detected": 7,
+      "missed": 16,
+      "miss_rate": 0.6956521739130435,
+      "score_min": 0.4446011781692505,
+      "score_mean": 0.7352740660957668,
+      "score_max": 1.0
+    },
+    "squeeze": {
+      "image_count": 20,
+      "detected": 12,
+      "missed": 8,
+      "miss_rate": 0.4,
+      "score_min": 0.6524900197982788,
+      "score_mean": 0.9010896474123001,
+      "score_max": 1.0
+    }
+  }
+}

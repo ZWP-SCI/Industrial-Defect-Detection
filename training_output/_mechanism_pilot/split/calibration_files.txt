@@ -1,0 +1,2 @@
+D:\Industrial-Defect-Detection\tests\regression\pilot_root\capsule/train/good/000.png
+D:\Industrial-Defect-Detection\tests\regression\pilot_root\capsule/train/good/005.png

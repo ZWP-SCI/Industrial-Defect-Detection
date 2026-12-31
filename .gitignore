@@ -1,0 +1,45 @@
+# ---- Python ----
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# ---- IDE / 本地工具 ----
+.idea/
+.vscode/
+.codeartsdoer/
+.workbuddy/
+
+# ---- 前端 ----
+frontend/node_modules/
+frontend/dist/
+frontend/*.log
+
+# ---- 数据集（MVTec AD 需自行下载，见 README）----
+datasets/
+
+# ---- 模型权重与大型二进制产物（仓库不收录，见 README）----
+*.ckpt
+*.pth
+*.pt
+*.npy
+*.npz
+
+# ---- 训练输出中的逐图图片（保留 md/json/csv/txt/log 报告）----
+training_output/**/*.png
+adaptive_experiment/**/*.png
+
+# ---- 本地备份与临时实验产物 ----
+backup/
+batch_engine_results/
+batch_results/
+predict_results/
+result/
+results/
+defect_mask.png
+result_preview.png
+smooth_map.png
+
+# ---- 平台运行数据（仅保留模型注册表，其余由后端启动时自动创建）----
+platform_data/*
+!platform_data/model_registry.json

@@ -1,0 +1,17 @@
+{
+    "checkpoint": "D:\\Industrial-Defect-Detection\\training_output\\experiments\\capsule__exp1_384\\checkpoints\\Patchcore\\MVTecAD\\capsule\\v1\\weights\\lightning\\model.ckpt",
+    "calibration_image_count": 44,
+    "score_min": 0.24196583032608032,
+    "score_max": 0.93691086769104,
+    "score_mean": 0.3735198642719876,
+    "score_std": 0.12320004065158555,
+    "thresholds": {
+        "P95": 0.5836694702506067,
+        "P97": 0.692590600848198,
+        "P98": 0.7593676221370698,
+        "P99": 0.8481392449140549
+    },
+    "selected_threshold": 0.8481392449140549,
+    "selected_rule": "P99",
+    "createdAt": "2026-12-30T16:31:34"
+}

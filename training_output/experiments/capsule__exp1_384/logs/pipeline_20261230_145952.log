@@ -1,0 +1,20 @@
+2026-12-30 14:59:52,399 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_384\logs\pipeline_20261230_145952.log
+2026-12-30 14:59:52,401 | INFO | 【实验模式】experiment=exp1_384，image_size=384，coreset_ratio=默认 0.1；注册表操作写入实验副本，不影响正式注册表
+2026-12-30 14:59:52,422 | INFO | 数据完整性校验通过
+2026-12-30 14:59:52,424 | INFO | 待执行阶段：train, calibrate, evaluate, register
+2026-12-30 14:59:52,430 | INFO | 【阶段开始】train
+2026-12-30 16:28:44,482 | INFO | checkpoint：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_384\checkpoints\Patchcore\MVTecAD\capsule\v1\weights\lightning\model.ckpt
+2026-12-30 16:28:44,487 | INFO | 【阶段成功】train，耗时 5332.1 秒
+2026-12-30 16:28:44,491 | INFO | 【阶段开始】calibrate
+2026-12-30 16:31:34,686 | INFO | P99 阈值：0.848139
+2026-12-30 16:31:34,692 | INFO | 【阶段成功】calibrate，耗时 170.2 秒
+2026-12-30 16:31:34,696 | INFO | 【阶段开始】evaluate
+2026-12-30 16:40:56,705 | INFO | 图片级 adaptive Accuracy：0.386364
+2026-12-30 16:40:56,711 | INFO | 【阶段成功】evaluate，耗时 562.0 秒
+2026-12-30 16:40:56,717 | INFO | 【阶段开始】register
+2026-12-30 16:40:56,723 | INFO | 注册条目已生成（状态 PENDING_CONFIRM），阈值 0.848139
+2026-12-30 16:40:56,729 | INFO | 【阶段成功】register，耗时 0.0 秒
+2026-12-30 16:40:56,731 | INFO | ==================================================
+2026-12-30 16:40:56,733 | INFO | 类别 capsule 管线执行完成
+2026-12-30 16:40:56,735 | INFO | 产物目录：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_384
+2026-12-30 16:40:56,737 | INFO | 实验注册候选：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_384\registry_candidate.json；请人工审阅评估报告后决定是否替换正式模型（走人工确认流程）

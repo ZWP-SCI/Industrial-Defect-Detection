@@ -1,0 +1,4 @@
+2026-12-29 23:38:32,047 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\_mechanism_pilot\logs\pipeline_20261229_233832.log
+2026-12-29 23:38:32,052 | INFO | 【阶段开始】evaluate
+2026-12-29 23:38:34,996 | INFO | 图片级 adaptive Accuracy：0.750000
+2026-12-29 23:38:35,001 | INFO | 【阶段成功】evaluate，耗时 2.9 秒

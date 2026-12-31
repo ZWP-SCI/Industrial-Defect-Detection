@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T12:15:49",
+  "categories": {
+    "bottle": {
+      "status": "AVAILABLE",
+      "checkpointPath": "D:\\Industrial-Defect-Detection\\result\\bottle\\Patchcore_adaptive\\Patchcore\\MVTecAD\\bottle\\v1\\weights\\lightning\\model.ckpt",
+      "threshold": 0.37834284603595714,
+      "thresholdSource": "自适应校准（P99）",
+      "metricsReportPath": "D:\\Industrial-Defect-Detection\\adaptive_experiment\\test_results\\adaptive_metrics.json",
+      "pixelMetricsPath": "D:\\Industrial-Defect-Detection\\pixel_results\\pixel_segmentation_metrics.json",
+      "pixelAurocCsvPath": "D:\\Industrial-Defect-Detection\\pixel_results\\pixel_image_results.csv",
+      "confirmedAt": "2026-12-29T22:42:53",
+      "failureReason": null,
+      "updatedAt": "2026-12-29T22:42:53"
+    },
+    "capsule": {
+      "status": "AVAILABLE",
+      "checkpointPath": "D:\\Industrial-Defect-Detection\\training_output\\capsule\\checkpoints\\Patchcore\\MVTecAD\\capsule\\v0\\weights\\lightning\\model.ckpt",
+      "threshold": 0.5879999005794525,
+      "thresholdSource": "manual_calibration_selection",
+      "metricsReportPath": "D:\\Industrial-Defect-Detection\\training_output\\capsule\\evaluation\\image_metrics.json",
+      "pixelMetricsPath": "D:\\Industrial-Defect-Detection\\training_output\\capsule\\evaluation\\pixel_metrics.json",
+      "pixelAurocCsvPath": "D:\\Industrial-Defect-Detection\\training_output\\capsule\\evaluation\\pixel_image_results.csv",
+      "confirmedAt": "2026-12-31T12:15:49",
+      "failureReason": null,
+      "updatedAt": "2026-12-31T12:15:49"
+    },
+    "metal_nut": {
+      "status": "AVAILABLE",
+      "checkpointPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\checkpoints\\Patchcore\\MVTecAD\\metal_nut\\v0\\weights\\lightning\\model.ckpt",
+      "threshold": 0.5728275841474534,
+      "thresholdSource": "自适应校准（P99）",
+      "metricsReportPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\evaluation\\image_metrics.json",
+      "pixelMetricsPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\evaluation\\pixel_metrics.json",
+      "pixelAurocCsvPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\evaluation\\pixel_image_results.csv",
+      "confirmedAt": "2026-12-30T01:33:39",
+      "failureReason": null,
+      "updatedAt": "2026-12-30T01:33:39"
+    }
+  }
+}

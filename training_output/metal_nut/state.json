@@ -1,0 +1,42 @@
+{
+  "category": "metal_nut",
+  "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut",
+  "stages": {
+    "split": {
+      "status": "成功",
+      "startedAt": "2026-12-30T01:03:13",
+      "finishedAt": "2026-12-30T01:03:33",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\split"
+    },
+    "train": {
+      "status": "成功",
+      "startedAt": "2026-12-30T01:03:33",
+      "finishedAt": "2026-12-30T01:19:55",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\checkpoints\\Patchcore\\MVTecAD\\metal_nut\\v0\\weights\\lightning\\model.ckpt"
+    },
+    "calibrate": {
+      "status": "成功",
+      "startedAt": "2026-12-30T01:19:55",
+      "finishedAt": "2026-12-30T01:20:48",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\calibration"
+    },
+    "evaluate": {
+      "status": "成功",
+      "startedAt": "2026-12-30T01:20:48",
+      "finishedAt": "2026-12-30T01:23:12",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\evaluation"
+    },
+    "register": {
+      "status": "成功",
+      "startedAt": "2026-12-30T01:23:12",
+      "finishedAt": "2026-12-30T01:23:12",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\platform_data\\model_registry.json"
+    }
+  },
+  "lastRunAt": "2026-12-30T01:23:12"
+}

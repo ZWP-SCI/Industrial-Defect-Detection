@@ -1,0 +1,42 @@
+{
+  "category": "capsule",
+  "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot",
+  "stages": {
+    "split": {
+      "status": "成功",
+      "startedAt": "2026-12-29T23:38:01",
+      "finishedAt": "2026-12-29T23:38:19",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\split"
+    },
+    "train": {
+      "status": "成功",
+      "startedAt": "2026-12-29T23:38:19",
+      "finishedAt": "2026-12-29T23:38:26",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\checkpoints\\Patchcore\\MVTecAD\\capsule\\v0\\weights\\lightning\\model.ckpt"
+    },
+    "calibrate": {
+      "status": "成功",
+      "startedAt": "2026-12-29T23:38:26",
+      "finishedAt": "2026-12-29T23:38:28",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\calibration"
+    },
+    "evaluate": {
+      "status": "成功",
+      "startedAt": "2026-12-29T23:38:32",
+      "finishedAt": "2026-12-29T23:38:34",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\evaluation"
+    },
+    "register": {
+      "status": "成功",
+      "startedAt": "2026-12-29T23:38:32",
+      "finishedAt": "2026-12-29T23:38:32",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\registry_copy.json"
+    }
+  },
+  "lastRunAt": "2026-12-29T23:38:34"
+}

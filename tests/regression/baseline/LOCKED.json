@@ -1,0 +1,54 @@
+{
+  "lockedAt": "2026-12-29T22:52:26",
+  "note": "基线一经采集即锁定只读，禁止重采迁就新代码",
+  "fixtureImages": [
+    {
+      "subDir": "good",
+      "fileName": "000.png"
+    },
+    {
+      "subDir": "good",
+      "fileName": "001.png"
+    },
+    {
+      "subDir": "good",
+      "fileName": "002.png"
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "000.png"
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "001.png"
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "002.png"
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "000.png"
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "001.png"
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "002.png"
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "000.png"
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "001.png"
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "002.png"
+    }
+  ]
+}

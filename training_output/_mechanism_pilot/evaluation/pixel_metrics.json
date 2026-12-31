@@ -1,0 +1,31 @@
+{
+    "overall": {
+        "image_count": 4,
+        "Precision": 0.668693009118541,
+        "Recall": 0.7036247334754797,
+        "F1": 0.6857142857142857,
+        "IoU": 0.5217391304347826,
+        "Pixel_Accuracy": 0.9976921081542969
+    },
+    "categories": {
+        "good": {
+            "image_count": 2,
+            "Precision": 0.0,
+            "Recall": 0.0,
+            "F1": 0.0,
+            "IoU": 0.0,
+            "Pixel_Accuracy": 1.0
+        },
+        "poke": {
+            "image_count": 2,
+            "Precision": 0.668693009118541,
+            "Recall": 0.7036247334754797,
+            "F1": 0.6857142857142857,
+            "IoU": 0.5217391304347826,
+            "Pixel_Accuracy": 0.9953842163085938
+        }
+    },
+    "pixelAurocMean": 0.9982638848797707,
+    "pixelAurocImageCount": 2,
+    "createdAt": "2026-12-29T23:38:34"
+}

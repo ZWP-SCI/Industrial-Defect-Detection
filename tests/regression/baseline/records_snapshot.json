@@ -1,0 +1,51 @@
+{
+  "collectedAt": "2026-12-29T22:52:26",
+  "total": 3,
+  "records": [
+    {
+      "recordId": "20261229151138_a790ef",
+      "imageName": "019.png",
+      "detectedAt": "2026-12-29T15:11:38",
+      "predLabel": "异常",
+      "predScore": 0.9428274631500244,
+      "threshold": 0.37834284603595714,
+      "inferenceTime": 507,
+      "imagePath": "D:\\Industrial-Defect-Detection\\platform_data\\uploads\\20261229151138_a790ef\\original.png",
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\platform_data\\artifacts\\20261229151138_a790ef",
+      "maskAreaRatio": 0.050994873046875,
+      "anomalyMapMin": 0.03108331561088562,
+      "anomalyMapMax": 0.8364983797073364,
+      "anomalyMapMean": 0.23010003566741943
+    },
+    {
+      "recordId": "20261229151106_b64dfd",
+      "imageName": "000.png",
+      "detectedAt": "2026-12-29T15:11:07",
+      "predLabel": "异常",
+      "predScore": 1.0,
+      "threshold": 0.37834284603595714,
+      "inferenceTime": 592,
+      "imagePath": "D:\\Industrial-Defect-Detection\\platform_data\\uploads\\20261229151106_b64dfd\\original.png",
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\platform_data\\artifacts\\20261229151106_b64dfd",
+      "maskAreaRatio": 0.89556884765625,
+      "anomalyMapMin": 0.28078725934028625,
+      "anomalyMapMax": 1.0,
+      "anomalyMapMean": 0.6968161463737488
+    },
+    {
+      "recordId": "20261229151019_6ce3ef",
+      "imageName": "015.png",
+      "detectedAt": "2026-12-29T15:10:20",
+      "predLabel": "异常",
+      "predScore": 0.9569382667541504,
+      "threshold": 0.37834284603595714,
+      "inferenceTime": 560,
+      "imagePath": "D:\\Industrial-Defect-Detection\\platform_data\\uploads\\20261229151019_6ce3ef\\original.png",
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\platform_data\\artifacts\\20261229151019_6ce3ef",
+      "maskAreaRatio": 0.1147003173828125,
+      "anomalyMapMin": 0.034877240657806396,
+      "anomalyMapMax": 0.8444226980209351,
+      "anomalyMapMean": 0.27587348222732544
+    }
+  ]
+}

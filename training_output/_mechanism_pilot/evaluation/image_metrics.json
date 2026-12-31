@@ -1,0 +1,43 @@
+{
+    "category": "capsule",
+    "checkpoint": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\checkpoints\\Patchcore\\MVTecAD\\capsule\\v0\\weights\\lightning\\model.ckpt",
+    "test_image_count": 4,
+    "adaptive_threshold": 0.31263568609952924,
+    "metrics": {
+        "original": {
+            "accuracy": 0.75,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "confusion_matrix": [
+                [
+                    2,
+                    0
+                ],
+                [
+                    1,
+                    1
+                ]
+            ]
+        },
+        "adaptive": {
+            "accuracy": 0.75,
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1": 0.8,
+            "confusion_matrix": [
+                [
+                    1,
+                    1
+                ],
+                [
+                    0,
+                    2
+                ]
+            ]
+        },
+        "image_AUROC": 1.0
+    },
+    "datasetScope": "基于 MVTec AD capsule 测试集（4 张图片）的离线评估结论",
+    "createdAt": "2026-12-29T23:38:34"
+}

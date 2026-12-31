@@ -1,0 +1,40 @@
+{
+    "checkpoint": "D:\\Industrial-Defect-Detection\\result\\bottle\\Patchcore_adaptive\\Patchcore\\MVTecAD\\bottle\\v1\\weights\\lightning\\model.ckpt",
+    "test_image_count": 83,
+    "adaptive_threshold": 0.37834284603595714,
+    "metrics": {
+        "original": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "confusion_matrix": [
+                [
+                    20,
+                    0
+                ],
+                [
+                    0,
+                    63
+                ]
+            ]
+        },
+        "adaptive": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "confusion_matrix": [
+                [
+                    20,
+                    0
+                ],
+                [
+                    0,
+                    63
+                ]
+            ]
+        },
+        "image_AUROC": 1.0
+    }
+}

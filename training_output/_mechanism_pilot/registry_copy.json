@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T23:38:32",
+  "categories": {
+    "bottle": {
+      "status": "AVAILABLE",
+      "checkpointPath": "D:\\Industrial-Defect-Detection\\result\\bottle\\Patchcore_adaptive\\Patchcore\\MVTecAD\\bottle\\v1\\weights\\lightning\\model.ckpt",
+      "threshold": 0.37834284603595714,
+      "thresholdSource": "自适应校准（P99）",
+      "metricsReportPath": "D:\\Industrial-Defect-Detection\\adaptive_experiment\\test_results\\adaptive_metrics.json",
+      "pixelMetricsPath": "D:\\Industrial-Defect-Detection\\pixel_results\\pixel_segmentation_metrics.json",
+      "pixelAurocCsvPath": "D:\\Industrial-Defect-Detection\\pixel_results\\pixel_image_results.csv",
+      "confirmedAt": "2026-12-29T22:42:53",
+      "failureReason": null,
+      "updatedAt": "2026-12-29T22:42:53"
+    },
+    "capsule": {
+      "status": "PENDING_CONFIRM",
+      "checkpointPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\checkpoints\\Patchcore\\MVTecAD\\capsule\\v0\\weights\\lightning\\model.ckpt",
+      "threshold": 0.31263568609952924,
+      "thresholdSource": "自适应校准（P99）",
+      "metricsReportPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\evaluation\\image_metrics.json",
+      "pixelMetricsPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\evaluation\\pixel_metrics.json",
+      "pixelAurocCsvPath": "D:\\Industrial-Defect-Detection\\training_output\\_mechanism_pilot\\evaluation\\pixel_image_results.csv",
+      "confirmedAt": null,
+      "failureReason": null,
+      "updatedAt": "2026-12-29T23:38:32"
+    },
+    "metal_nut": {
+      "status": "NOT_TRAINED",
+      "checkpointPath": null,
+      "threshold": null,
+      "thresholdSource": null,
+      "metricsReportPath": null,
+      "pixelMetricsPath": null,
+      "pixelAurocCsvPath": null,
+      "confirmedAt": null,
+      "failureReason": null,
+      "updatedAt": "2026-12-29T22:42:53"
+    }
+  }
+}

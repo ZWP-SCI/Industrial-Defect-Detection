@@ -1,0 +1,90 @@
+D:\Industrial-Defect-Detection\.venv\Lib\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+D:\Industrial-Defect-Detection\.venv\Lib\site-packages\anomalib\models\image\dinomaly\components\layers.py:22: FutureWarning: The anomalib.models.components.dinov2 package is deprecated and will be removed in a future release. Please use the timm-based feature extractor instead: anomalib.models.components.feature_extractors.TimmFeatureExtractor
+  from anomalib.models.components.dinov2.layers import Attention, DropPath, LayerScale, MemEffAttention
+GPU available: False, used: False
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Restoring states from the checkpoint path at D:\Industrial-Defect-Detection\training_output\metal_nut\checkpoints\Patchcore\MVTecAD\metal_nut\v0\weights\lightning\model.ckpt
+D:\Industrial-Defect-Detection\.venv\Lib\site-packages\lightning\pytorch\callbacks\model_checkpoint.py:566: The dirpath has changed from 'D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\checkpoints\\Patchcore\\MVTecAD\\metal_nut\\v0\\weights\\lightning' to 'D:\\Industrial-Defect-Detection\\diagnostics\\metal_nut_20261231\\engine_runs\\Patchcore\\latest\\weights\\lightning', therefore `best_model_score`, `kth_best_model_path`, `kth_value`, `last_model_path` and `best_k_models` won't be reloaded. Only `best_model_path` will be reloaded.
+Loaded model weights from the checkpoint at D:\Industrial-Defect-Detection\training_output\metal_nut\checkpoints\Patchcore\MVTecAD\metal_nut\v0\weights\lightning\model.ckpt
+D:\Industrial-Defect-Detection\.venv\Lib\site-packages\lightning\pytorch\utilities\_pytree.py:21: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+D:\Industrial-Defect-Detection\.venv\Lib\site-packages\lightning\pytorch\trainer\connectors\data_connector.py:434: The 'predict_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=31` in the `DataLoader` to improve performance.
+D:\Industrial-Defect-Detection\.venv\Lib\site-packages\torch\utils\data\dataloader.py:758: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+Predicting ----------------------------------- 1/1 0:00:00 • 0:00:00 0.00it/s 
+The following callbacks returned in `LightningModule.configure_callbacks` will override existing callbacks passed to Trainer: Evaluator, ImageVisualizer, PostProcessor, PreProcessor
+Restoring states from the checkpoint path at D:\Industrial-Defect-Detection\training_output\metal_nut\checkpoints\Patchcore\MVTecAD\metal_nut\v0\weights\lightning\model.ckpt
+Loaded model weights from the checkpoint at D:\Industrial-Defect-Detection\training_output\metal_nut\checkpoints\Patchcore\MVTecAD\metal_nut\v0\weights\lightning\model.ckpt
+Predicting ----------------------------------- 1/1 0:00:00 • 0:00:00 0.00it/s 
+The following callbacks returned in `LightningModule.configure_callbacks` will override existing callbacks passed to Trainer: Evaluator, ImageVisualizer, PostProcessor, PreProcessor
+Restoring states from the checkpoint path at D:\Industrial-Defect-Detection\training_output\metal_nut\checkpoints\Patchcore\MVTecAD\metal_nut\v0\weights\lightning\model.ckpt
+Loaded model weights from the checkpoint at D:\Industrial-Defect-Detection\training_output\metal_nut\checkpoints\Patchcore\MVTecAD\metal_nut\v0\weights\lightning\model.ckpt
+Predicting ----------------------------------- 1/1 0:00:00 • 0:00:00 0.00it/s 
+{
+  "post_processor": {
+    "image_min": 32.55213928222656,
+    "image_max": 61.89405059814453,
+    "image_threshold": 41.105384826660156,
+    "pixel_threshold": 38.693870544433594,
+    "pixel_min": 7.242262363433838,
+    "pixel_max": 59.47663879394531,
+    "normalized_pixel_threshold": 0.5,
+    "pre_processor": "Compose(\n      Resize(size=[256, 256], interpolation=InterpolationMode.BILINEAR, antialias=True)\n      Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225], inplace=False)\n)",
+    "image_size": null,
+    "pre_processor_class": "PreProcessor"
+  },
+  "results": [
+    {
+      "image": "good/000.png",
+      "truth": "正常",
+      "raw_score": 37.587650299072266,
+      "raw_map_max": 36.83356857299805,
+      "normalized_score": 0.38011229038238525,
+      "recomputed_from_formula": 0.38011229092361404,
+      "builtin_label": false,
+      "builtin_image_threshold": 41.105384826660156,
+      "map_min": 0.0,
+      "map_max": 0.4643854796886444,
+      "mask_pixels": 0,
+      "mask_ratio": 0.0,
+      "platform_label": "正常",
+      "predict_seconds": 0.549,
+      "first_call": true
+    },
+    {
+      "image": "scratch/000.png",
+      "truth": "异常(划痕)",
+      "raw_score": 41.10539627075195,
+      "raw_map_max": 39.75384521484375,
+      "normalized_score": 0.5000004172325134,
+      "recomputed_from_formula": 0.5000003900254375,
+      "builtin_label": true,
+      "builtin_image_threshold": 41.105384826660156,
+      "map_min": 0.0,
+      "map_max": 0.5202926397323608,
+      "mask_pixels": 160,
+      "mask_ratio": 0.00244140625,
+      "platform_label": "正常",
+      "predict_seconds": 0.532,
+      "first_call": false
+    },
+    {
+      "image": "bent/000.png",
+      "truth": "异常(弯曲)",
+      "raw_score": 54.85037612915039,
+      "raw_map_max": 53.66315460205078,
+      "normalized_score": 0.9684422612190247,
+      "recomputed_from_formula": 0.9684422618043149,
+      "builtin_label": true,
+      "builtin_image_threshold": 41.105384826660156,
+      "map_min": 0.0,
+      "map_max": 0.7865791320800781,
+      "mask_pixels": 5953,
+      "mask_ratio": 0.0908355712890625,
+      "platform_label": "异常",
+      "predict_seconds": 0.599,
+      "first_call": false
+    }
+  ]
+}

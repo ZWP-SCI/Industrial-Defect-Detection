@@ -1,0 +1,3 @@
+2026-12-30 12:31:14,935 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_512\logs\pipeline_20261230_123114.log
+2026-12-30 12:31:14,937 | INFO | 【实验模式】experiment=exp1_512，image_size=512，coreset_ratio=默认 0.1；注册表操作写入实验副本，不影响正式注册表
+2026-12-30 12:31:14,959 | INFO | 数据完整性校验通过

@@ -1,0 +1,78 @@
+{
+  "collectedAt": "2026-12-29T22:52:26",
+  "threshold": 0.5,
+  "images": [
+    {
+      "subDir": "good",
+      "fileName": "000.png",
+      "score": 0.20583364367485046,
+      "predLabel": "正常"
+    },
+    {
+      "subDir": "good",
+      "fileName": "001.png",
+      "score": 0.28227919340133667,
+      "predLabel": "正常"
+    },
+    {
+      "subDir": "good",
+      "fileName": "002.png",
+      "score": 0.24703925848007202,
+      "predLabel": "正常"
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "000.png",
+      "score": 0.9261230230331421,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "001.png",
+      "score": 0.9033606052398682,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "002.png",
+      "score": 0.9003621339797974,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "000.png",
+      "score": 0.6253023743629456,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "001.png",
+      "score": 0.883848249912262,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "002.png",
+      "score": 0.9100089073181152,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "000.png",
+      "score": 0.80641770362854,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "001.png",
+      "score": 0.5850159525871277,
+      "predLabel": "异常"
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "002.png",
+      "score": 0.7846286296844482,
+      "predLabel": "异常"
+    }
+  ]
+}

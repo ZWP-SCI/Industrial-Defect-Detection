@@ -1,0 +1,42 @@
+{
+  "category": "capsule",
+  "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\experiments\\capsule__exp1_512",
+  "stages": {
+    "split": {
+      "status": "成功",
+      "startedAt": "2026-12-30T12:34:04",
+      "finishedAt": "2026-12-30T12:34:32",
+      "failureReason": null,
+      "artifactsPath": "D:\\Industrial-Defect-Detection\\training_output\\experiments\\capsule__exp1_512\\split"
+    },
+    "train": {
+      "status": "失败",
+      "startedAt": "2026-12-30T12:34:32",
+      "finishedAt": "2026-12-30T12:38:04",
+      "failureReason": "RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 4404019200 bytes.",
+      "artifactsPath": null
+    },
+    "calibrate": {
+      "status": "未开始",
+      "startedAt": null,
+      "finishedAt": null,
+      "failureReason": null,
+      "artifactsPath": null
+    },
+    "evaluate": {
+      "status": "未开始",
+      "startedAt": null,
+      "finishedAt": null,
+      "failureReason": null,
+      "artifactsPath": null
+    },
+    "register": {
+      "status": "未开始",
+      "startedAt": null,
+      "finishedAt": null,
+      "failureReason": null,
+      "artifactsPath": null
+    }
+  },
+  "lastRunAt": "2026-12-30T12:38:04"
+}

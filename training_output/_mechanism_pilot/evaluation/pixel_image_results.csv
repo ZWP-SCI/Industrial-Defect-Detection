@@ -1,0 +1,3 @@
+﻿category,image,pixel_auroc,anomaly_pixels,total_pixels
+poke,000.png,0.9970875650017541,815,65536
+poke,001.png,0.9994402047577873,123,65536

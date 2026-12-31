@@ -1,0 +1,26 @@
+{
+  "collectedAt": "2026-12-29T22:52:26",
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "imageAuroc": 1.0,
+    "pixelAuroc": 0.9907516347440357,
+    "iou": 0.5710112409971057,
+    "confusionMatrix": [
+      [
+        20,
+        0
+      ],
+      [
+        0,
+        63
+      ]
+    ],
+    "evaluatedImageCount": 83,
+    "datasetScope": "基于 MVTec AD bottle 测试集（83 张图片）的离线评估结论",
+    "pixelAurocScope": "63 张异常图片逐图 Pixel AUROC 的平均值",
+    "missingIndicators": []
+  }
+}

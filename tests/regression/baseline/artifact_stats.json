@@ -1,0 +1,197 @@
+{
+  "collectedAt": "2026-12-29T22:52:26",
+  "images": [
+    {
+      "subDir": "good",
+      "fileName": "000.png",
+      "maskAreaRatio": 0.0,
+      "anomalyMapMin": 0.032804012298583984,
+      "anomalyMapMax": 0.2930256128311157,
+      "anomalyMapMean": 0.1892574578523636,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "good",
+      "fileName": "001.png",
+      "maskAreaRatio": 0.0,
+      "anomalyMapMin": 0.03515264391899109,
+      "anomalyMapMax": 0.34432217478752136,
+      "anomalyMapMean": 0.18261316418647766,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "good",
+      "fileName": "002.png",
+      "maskAreaRatio": 0.0,
+      "anomalyMapMin": 0.02736172080039978,
+      "anomalyMapMax": 0.3270382285118103,
+      "anomalyMapMean": 0.191900834441185,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "000.png",
+      "maskAreaRatio": 0.168914794921875,
+      "anomalyMapMin": 0.03370508551597595,
+      "anomalyMapMax": 0.8357502222061157,
+      "anomalyMapMean": 0.30577075481414795,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "001.png",
+      "maskAreaRatio": 0.1673736572265625,
+      "anomalyMapMin": 0.03597956895828247,
+      "anomalyMapMax": 0.8203383684158325,
+      "anomalyMapMean": 0.29435789585113525,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "broken_large",
+      "fileName": "002.png",
+      "maskAreaRatio": 0.246246337890625,
+      "anomalyMapMin": 0.029358506202697754,
+      "anomalyMapMax": 0.8258755207061768,
+      "anomalyMapMean": 0.3405894637107849,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "000.png",
+      "maskAreaRatio": 0.008514404296875,
+      "anomalyMapMin": 0.034886449575424194,
+      "anomalyMapMax": 0.6002749800682068,
+      "anomalyMapMean": 0.1915423721075058,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "001.png",
+      "maskAreaRatio": 0.033477783203125,
+      "anomalyMapMin": 0.038559556007385254,
+      "anomalyMapMax": 0.7954291105270386,
+      "anomalyMapMean": 0.2130650281906128,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "broken_small",
+      "fileName": "002.png",
+      "maskAreaRatio": 0.0493316650390625,
+      "anomalyMapMin": 0.03865101933479309,
+      "anomalyMapMax": 0.7983679175376892,
+      "anomalyMapMean": 0.2311178743839264,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "000.png",
+      "maskAreaRatio": 0.0976409912109375,
+      "anomalyMapMin": 0.03294900059700012,
+      "anomalyMapMax": 0.7434642910957336,
+      "anomalyMapMean": 0.2822425961494446,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "001.png",
+      "maskAreaRatio": 0.0714874267578125,
+      "anomalyMapMin": 0.03476715087890625,
+      "anomalyMapMax": 0.5843208432197571,
+      "anomalyMapMean": 0.25439587235450745,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    },
+    {
+      "subDir": "contamination",
+      "fileName": "002.png",
+      "maskAreaRatio": 0.025115966796875,
+      "anomalyMapMin": 0.032241493463516235,
+      "anomalyMapMax": 0.7193371653556824,
+      "anomalyMapMean": 0.23671545088291168,
+      "artifactFiles": [
+        "anomaly_heatmap.png",
+        "anomaly_map.npy",
+        "anomaly_overlay.png",
+        "mask_overlay.png",
+        "original.png",
+        "pred_mask.png"
+      ]
+    }
+  ]
+}

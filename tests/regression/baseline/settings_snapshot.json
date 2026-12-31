@@ -1,0 +1,26 @@
+{
+  "collectedAt": "2026-12-29T22:52:26",
+  "settings": {
+    "modelName": "PatchCore",
+    "modelVersion": "Patchcore_adaptive v1",
+    "activeCheckpointPath": "D:\\Industrial-Defect-Detection\\result\\bottle\\Patchcore_adaptive\\Patchcore\\MVTecAD\\bottle\\v1\\weights\\lightning\\model.ckpt",
+    "inferenceDevice": "CPU",
+    "anomalyThreshold": 0.5,
+    "thresholdSource": "手动设置",
+    "maxUploadSizeMb": 20,
+    "supportedCategories": [
+      {
+        "name": "bottle",
+        "status": "可用模型"
+      },
+      {
+        "name": "capsule",
+        "status": "暂无模型"
+      },
+      {
+        "name": "metal_nut",
+        "status": "暂无模型"
+      }
+    ]
+  }
+}

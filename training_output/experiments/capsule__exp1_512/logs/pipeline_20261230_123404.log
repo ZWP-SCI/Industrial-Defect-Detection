@@ -1,0 +1,11 @@
+2026-12-30 12:34:04,867 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_512\logs\pipeline_20261230_123404.log
+2026-12-30 12:34:04,869 | INFO | 【实验模式】experiment=exp1_512，image_size=512，coreset_ratio=默认 0.1；注册表操作写入实验副本，不影响正式注册表
+2026-12-30 12:34:04,888 | INFO | 数据完整性校验通过
+2026-12-30 12:34:04,928 | INFO | 实验注册表副本初始化：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_512\registry_candidate.json（基线 = 正式注册表）
+2026-12-30 12:34:04,937 | INFO | 待执行阶段：split, train, calibrate, evaluate, register
+2026-12-30 12:34:04,942 | INFO | 【阶段开始】split
+2026-12-30 12:34:32,166 | INFO | 划分完成：训练 175 张 / 校准 44 张（共 219 张），image_size=512
+2026-12-30 12:34:32,171 | INFO | 【阶段成功】split，耗时 27.2 秒
+2026-12-30 12:34:32,175 | INFO | 【阶段开始】train
+2026-12-30 12:38:04,409 | ERROR | 【阶段失败】train：RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 4404019200 bytes.
+2026-12-30 12:38:04,415 | INFO | 注册表状态 → TRAINING_FAILED

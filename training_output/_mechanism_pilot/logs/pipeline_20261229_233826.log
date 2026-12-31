@@ -1,0 +1,10 @@
+2026-12-29 23:38:26,781 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\_mechanism_pilot\logs\pipeline_20261229_233826.log
+2026-12-29 23:38:26,786 | INFO | 【阶段开始】calibrate
+2026-12-29 23:38:28,941 | INFO | P99 阈值：0.312636
+2026-12-29 23:38:28,947 | INFO | 【阶段成功】calibrate，耗时 2.2 秒
+2026-12-29 23:38:28,952 | INFO | 【阶段开始】evaluate
+2026-12-29 23:38:32,006 | INFO | 图片级 adaptive Accuracy：0.750000
+2026-12-29 23:38:32,011 | INFO | 【阶段成功】evaluate，耗时 3.1 秒
+2026-12-29 23:38:32,016 | INFO | 【阶段开始】register
+2026-12-29 23:38:32,022 | INFO | 注册条目已生成（状态 PENDING_CONFIRM），阈值 0.312636
+2026-12-29 23:38:32,027 | INFO | 【阶段成功】register，耗时 0.0 秒

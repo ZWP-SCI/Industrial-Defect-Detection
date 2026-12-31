@@ -1,0 +1,67 @@
+{
+  "post_processor": {
+    "image_min": 32.55213928222656,
+    "image_max": 61.89405059814453,
+    "image_threshold": 41.105384826660156,
+    "pixel_threshold": 38.693870544433594,
+    "pixel_min": 7.242262363433838,
+    "pixel_max": 59.47663879394531,
+    "normalized_pixel_threshold": 0.5,
+    "pre_processor": "Compose(\n      Resize(size=[256, 256], interpolation=InterpolationMode.BILINEAR, antialias=True)\n      Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225], inplace=False)\n)",
+    "image_size": null,
+    "pre_processor_class": "PreProcessor"
+  },
+  "results": [
+    {
+      "image": "good/000.png",
+      "truth": "正常",
+      "raw_score": 37.587650299072266,
+      "raw_map_max": 36.83356857299805,
+      "normalized_score": 0.38011229038238525,
+      "recomputed_from_formula": 0.38011229092361404,
+      "builtin_label": false,
+      "builtin_image_threshold": 41.105384826660156,
+      "map_min": 0.0,
+      "map_max": 0.4643854796886444,
+      "mask_pixels": 0,
+      "mask_ratio": 0.0,
+      "platform_label": "正常",
+      "predict_seconds": 0.549,
+      "first_call": true
+    },
+    {
+      "image": "scratch/000.png",
+      "truth": "异常(划痕)",
+      "raw_score": 41.10539627075195,
+      "raw_map_max": 39.75384521484375,
+      "normalized_score": 0.5000004172325134,
+      "recomputed_from_formula": 0.5000003900254375,
+      "builtin_label": true,
+      "builtin_image_threshold": 41.105384826660156,
+      "map_min": 0.0,
+      "map_max": 0.5202926397323608,
+      "mask_pixels": 160,
+      "mask_ratio": 0.00244140625,
+      "platform_label": "正常",
+      "predict_seconds": 0.532,
+      "first_call": false
+    },
+    {
+      "image": "bent/000.png",
+      "truth": "异常(弯曲)",
+      "raw_score": 54.85037612915039,
+      "raw_map_max": 53.66315460205078,
+      "normalized_score": 0.9684422612190247,
+      "recomputed_from_formula": 0.9684422618043149,
+      "builtin_label": true,
+      "builtin_image_threshold": 41.105384826660156,
+      "map_min": 0.0,
+      "map_max": 0.7865791320800781,
+      "mask_pixels": 5953,
+      "mask_ratio": 0.0908355712890625,
+      "platform_label": "异常",
+      "predict_seconds": 0.599,
+      "first_call": false
+    }
+  ]
+}

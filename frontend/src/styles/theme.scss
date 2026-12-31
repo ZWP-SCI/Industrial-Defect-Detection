@@ -1,0 +1,105 @@
+@use './variables' as *;
+
+html.dark {
+  --el-color-primary: #36cfc9;
+  --el-color-primary-light-3: #2ab3ae;
+  --el-color-primary-light-5: #23918d;
+  --el-color-primary-light-7: #1c6f6c;
+  --el-color-primary-light-8: #195c5a;
+  --el-color-primary-light-9: #164847;
+  --el-color-primary-dark-2: #4dd8d3;
+  --el-bg-color: #1e2330;
+  --el-bg-color-overlay: #232939;
+  --el-bg-color-page: #14161f;
+  --el-border-color: #2a3040;
+  --el-border-color-light: #2a3040;
+  --el-border-color-lighter: #252b3a;
+  --el-fill-color-blank: #1e2330;
+  --el-fill-color-light: #232939;
+  --el-text-color-primary: #e8ecf4;
+  --el-text-color-regular: #c4cbdb;
+  --el-text-color-secondary: #8a93a6;
+  --el-text-color-placeholder: #5c6579;
+  --el-success-color: #52e0c1;
+  --el-danger-color: #ff6b5b;
+  --el-warning-color: #f0a35b;
+  --el-disabled-bg-color: #232939;
+  --el-mask-color: rgba(10, 12, 18, 0.7);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  background: $bg-global;
+  color: $text-primary;
+  font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  font-size: 14px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3040;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.glow-line {
+  height: 2px;
+  background: linear-gradient(90deg, $accent, $accent-partner);
+  border-radius: 2px;
+  box-shadow: 0 0 8px rgba(54, 207, 201, 0.45);
+}
+
+.glow-node {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: $accent;
+  box-shadow: 0 0 8px rgba(54, 207, 201, 0.75);
+}
+
+.panel-card {
+  background: $bg-panel;
+  border: 1px solid $border-panel;
+  border-radius: $radius-card;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    border-color: rgba(54, 207, 201, 0.55);
+    box-shadow: 0 0 14px rgba(54, 207, 201, 0.18);
+  }
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.page-section {
+  margin-bottom: $gap-section;
+}
+
+.el-table {
+  --el-table-bg-color: #1e2330;
+  --el-table-tr-bg-color: #1e2330;
+  --el-table-header-bg-color: #232939;
+  --el-table-row-hover-bg-color: #232939;
+  --el-table-border-color: #2a3040;
+}

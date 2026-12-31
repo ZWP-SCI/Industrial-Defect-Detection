@@ -1,0 +1,17 @@
+{
+    "checkpoint": "D:\\Industrial-Defect-Detection\\training_output\\metal_nut\\checkpoints\\Patchcore\\MVTecAD\\metal_nut\\v0\\weights\\lightning\\model.ckpt",
+    "calibration_image_count": 44,
+    "score_min": 0.17821398377418518,
+    "score_max": 0.6355627179145813,
+    "score_mean": 0.30318128994920035,
+    "score_std": 0.08328272538924786,
+    "thresholds": {
+        "P95": 0.4406439363956452,
+        "P97": 0.47682552307844167,
+        "P98": 0.5100924503803254,
+        "P99": 0.5728275841474534
+    },
+    "selected_threshold": 0.5728275841474534,
+    "selected_rule": "P99",
+    "createdAt": "2026-12-30T01:20:48"
+}

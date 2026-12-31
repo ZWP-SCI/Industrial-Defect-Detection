@@ -1,0 +1,16 @@
+{
+    "checkpoint": "D:\\Industrial-Defect-Detection\\result\\bottle\\Patchcore_adaptive\\Patchcore\\MVTecAD\\bottle\\v1\\weights\\lightning\\model.ckpt",
+    "calibration_image_count": 42,
+    "score_min": 0.16344311833381653,
+    "score_max": 0.39845120906829834,
+    "score_mean": 0.2440808308976037,
+    "score_std": 0.04935242330159116,
+    "thresholds": {
+        "P95": 0.33021523058414454,
+        "P97": 0.3451417905092239,
+        "P98": 0.3582344830036163,
+        "P99": 0.37834284603595714
+    },
+    "selected_threshold": 0.37834284603595714,
+    "selected_rule": "P99"
+}

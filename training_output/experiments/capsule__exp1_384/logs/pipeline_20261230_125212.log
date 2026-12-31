@@ -1,0 +1,9 @@
+2026-12-30 12:52:12,755 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_384\logs\pipeline_20261230_125212.log
+2026-12-30 12:52:12,758 | INFO | 【实验模式】experiment=exp1_384，image_size=384，coreset_ratio=默认 0.1；注册表操作写入实验副本，不影响正式注册表
+2026-12-30 12:52:12,783 | INFO | 数据完整性校验通过
+2026-12-30 12:52:12,788 | INFO | 实验注册表副本初始化：D:\Industrial-Defect-Detection\training_output\experiments\capsule__exp1_384\registry_candidate.json（基线 = 正式注册表）
+2026-12-30 12:52:12,792 | INFO | 待执行阶段：split, train, calibrate, evaluate, register
+2026-12-30 12:52:12,797 | INFO | 【阶段开始】split
+2026-12-30 12:52:34,865 | INFO | 划分完成：训练 175 张 / 校准 44 张（共 219 张），image_size=384
+2026-12-30 12:52:34,871 | INFO | 【阶段成功】split，耗时 22.1 秒
+2026-12-30 12:52:34,876 | INFO | 【阶段开始】train

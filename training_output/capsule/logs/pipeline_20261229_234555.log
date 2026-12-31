@@ -1,0 +1,24 @@
+2026-12-29 23:45:55,488 | INFO | 管线日志：D:\Industrial-Defect-Detection\training_output\capsule\logs\pipeline_20261229_234555.log
+2026-12-29 23:45:55,496 | INFO | 数据完整性校验通过
+2026-12-29 23:45:55,498 | INFO | 注册表状态 → TRAINING
+2026-12-29 23:45:55,498 | INFO | 待执行阶段：split, train, calibrate, evaluate, register
+2026-12-29 23:45:55,499 | INFO | 【阶段开始】split
+2026-12-29 23:46:02,154 | INFO | 划分完成：训练 175 张 / 校准 44 张（共 219 张）
+2026-12-29 23:46:02,154 | INFO | 【阶段成功】split，耗时 6.7 秒
+2026-12-29 23:46:02,191 | INFO | 【阶段开始】train
+2026-12-30 00:02:29,930 | INFO | checkpoint：D:\Industrial-Defect-Detection\training_output\capsule\checkpoints\Patchcore\MVTecAD\capsule\v0\weights\lightning\model.ckpt
+2026-12-30 00:02:29,931 | INFO | 【阶段成功】train，耗时 987.7 秒
+2026-12-30 00:02:29,932 | INFO | 【阶段开始】calibrate
+2026-12-30 00:03:20,326 | INFO | P99 阈值：0.634518
+2026-12-30 00:03:20,333 | INFO | 注册表状态 → PENDING_EVALUATION
+2026-12-30 00:03:20,334 | INFO | 【阶段成功】calibrate，耗时 50.4 秒
+2026-12-30 00:03:20,335 | INFO | 【阶段开始】evaluate
+2026-12-30 00:05:44,216 | INFO | 图片级 adaptive Accuracy：0.674242
+2026-12-30 00:05:44,217 | INFO | 【阶段成功】evaluate，耗时 143.9 秒
+2026-12-30 00:05:44,217 | INFO | 【阶段开始】register
+2026-12-30 00:05:44,225 | INFO | 注册条目已生成（状态 PENDING_CONFIRM），阈值 0.634518
+2026-12-30 00:05:44,226 | INFO | 【阶段成功】register，耗时 0.0 秒
+2026-12-30 00:05:44,226 | INFO | ==================================================
+2026-12-30 00:05:44,226 | INFO | 类别 capsule 管线执行完成
+2026-12-30 00:05:44,226 | INFO | 产物目录：D:\Industrial-Defect-Detection\training_output\capsule
+2026-12-30 00:05:44,226 | INFO | 请人工审阅评估报告后执行：python training/confirm_registration.py --category capsule
